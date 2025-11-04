@@ -1,0 +1,11 @@
+/env/
+/__pycache__/
+/.vscode/
+/.pytest_cache/
+/src/__pycache__/
+/tests/__pycache__/
+/pages/__pycache__/
+/tests/test_saludar/__pycache__/
+/tests/test_validar_pass/__pycache__/
+/tests/test_validar_usuario/__pycache__/
+/tests/test_validar_user_pass/__pycache__/
